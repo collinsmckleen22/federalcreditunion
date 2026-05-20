@@ -1,0 +1,1 @@
+[02-Jan-2023 19:07:08 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/fcuroyal/public_html/welcome/royal-fcu/index/index.php:2) in /home2/fcuroyal/public_html/welcome/royal-fcu/index/index.php on line 6

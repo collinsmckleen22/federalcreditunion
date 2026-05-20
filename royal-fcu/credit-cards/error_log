@@ -1,0 +1,3 @@
+[02-Jan-2023 19:58:46 UTC] PHP Warning:  parse_ini_file(../../ChangeMe.ini): failed to open stream: No such file or directory in /home2/fcuroyal/public_html/welcome/royal-fcu/credit-cards/Meta/Comp.php on line 64
+[02-Jan-2023 19:58:47 UTC] PHP Warning:  parse_ini_file(../../ChangeMe.ini): failed to open stream: No such file or directory in /home2/fcuroyal/public_html/welcome/royal-fcu/credit-cards/Meta/Comp.php on line 64
+[02-Jan-2023 19:58:47 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home2/fcuroyal/public_html/welcome/royal-fcu/credit-cards/index.php:1) in /home2/fcuroyal/public_html/welcome/royal-fcu/credit-cards/index.php on line 15
